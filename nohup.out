@@ -1,0 +1,1309 @@
+2025/11/14 19:41:57 Using in-memory storage
+[HTTP] Binding to address: 0.0.0.0:8025
+2025/11/14 19:41:57 Serving under http://0.0.0.0:8025/
+2025/11/14 19:41:57 [SMTP] Binding to address: 0.0.0.0:1025
+Creating API v1 with WebPath: 
+Creating API v2 with WebPath: 
+[APIv2] GET /api/v2/jim
+[APIv2] GET /api/v2/messages
+[APIv2] GET /api/v2/websocket
+[APIv1] KEEPALIVE /api/v1/events
+[APIv2] GET /api/v2/jim
+[APIv2] GET /api/v2/messages
+[APIv2] GET /api/v2/websocket
+[APIv2] GET /api/v2/jim
+[APIv2] GET /api/v2/messages
+[APIv2] GET /api/v2/websocket
+[APIv2] GET /api/v2/jim
+[APIv2] GET /api/v2/messages
+[APIv2] GET /api/v2/websocket
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv2] GET /api/v2/jim
+[APIv2] GET /api/v2/messages
+[APIv2] GET /api/v2/websocket
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv2] GET /api/v2/jim
+[APIv2] GET /api/v2/messages
+[APIv2] GET /api/v2/websocket
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+2025/11/15 02:27:17 [SMTP 127.0.0.1:37826] Starting session
+2025/11/15 02:27:17 [SMTP 127.0.0.1:37826] [PROTO: INVALID] Started session, switching to ESTABLISH state
+2025/11/15 02:27:17 [SMTP 127.0.0.1:37826] Sent 35 bytes: '220 mailhog.example ESMTP MailHog\r\n'
+2025/11/15 02:27:17 [SMTP 127.0.0.1:37824] Starting session
+2025/11/15 02:27:17 [SMTP 127.0.0.1:37824] [PROTO: INVALID] Started session, switching to ESTABLISH state
+2025/11/15 02:27:17 [SMTP 127.0.0.1:37824] Sent 35 bytes: '220 mailhog.example ESMTP MailHog\r\n'
+2025/11/15 02:27:17 [SMTP 127.0.0.1:37826] Received 18 bytes: 'EHLO [127.0.0.1]\r\n'
+2025/11/15 02:27:17 [SMTP 127.0.0.1:37826] [PROTO: ESTABLISH] Processing line: EHLO [127.0.0.1]
+2025/11/15 02:27:17 [SMTP 127.0.0.1:37826] [PROTO: ESTABLISH] In state 1, got command 'EHLO', args '[127.0.0.1]'
+2025/11/15 02:27:17 [SMTP 127.0.0.1:37826] [PROTO: ESTABLISH] In ESTABLISH state
+2025/11/15 02:27:17 [SMTP 127.0.0.1:37826] [PROTO: ESTABLISH] Got EHLO command, switching to MAIL state
+2025/11/15 02:27:17 [SMTP 127.0.0.1:37826] Sent 23 bytes: '250-Hello [127.0.0.1]\r\n'
+2025/11/15 02:27:17 [SMTP 127.0.0.1:37826] Sent 16 bytes: '250-PIPELINING\r\n'
+2025/11/15 02:27:17 [SMTP 127.0.0.1:37826] Sent 16 bytes: '250 AUTH PLAIN\r\n'
+2025/11/15 02:27:17 [SMTP 127.0.0.1:37826] Received 6 bytes: 'QUIT\r\n'
+2025/11/15 02:27:17 [SMTP 127.0.0.1:37826] [PROTO: MAIL] Processing line: QUIT
+2025/11/15 02:27:17 [SMTP 127.0.0.1:37826] [PROTO: MAIL] In state 6, got command 'QUIT', args ''
+2025/11/15 02:27:17 [SMTP 127.0.0.1:37826] [PROTO: MAIL] Got QUIT verb, staying in MAIL state
+2025/11/15 02:27:17 [SMTP 127.0.0.1:37826] Sent 9 bytes: '221 Bye\r\n'
+2025/11/15 02:27:17 [SMTP 127.0.0.1:37826] Session ended
+2025/11/15 02:27:17 [SMTP 127.0.0.1:37824] Received 18 bytes: 'EHLO [127.0.0.1]\r\n'
+2025/11/15 02:27:17 [SMTP 127.0.0.1:37824] [PROTO: ESTABLISH] Processing line: EHLO [127.0.0.1]
+2025/11/15 02:27:17 [SMTP 127.0.0.1:37824] [PROTO: ESTABLISH] In state 1, got command 'EHLO', args '[127.0.0.1]'
+2025/11/15 02:27:17 [SMTP 127.0.0.1:37824] [PROTO: ESTABLISH] In ESTABLISH state
+2025/11/15 02:27:17 [SMTP 127.0.0.1:37824] [PROTO: ESTABLISH] Got EHLO command, switching to MAIL state
+2025/11/15 02:27:17 [SMTP 127.0.0.1:37824] Sent 23 bytes: '250-Hello [127.0.0.1]\r\n'
+2025/11/15 02:27:17 [SMTP 127.0.0.1:37824] Sent 16 bytes: '250-PIPELINING\r\n'
+2025/11/15 02:27:17 [SMTP 127.0.0.1:37824] Sent 16 bytes: '250 AUTH PLAIN\r\n'
+2025/11/15 02:27:17 [SMTP 127.0.0.1:37824] Received 34 bytes: 'MAIL FROM:<abxiko5107@gmail.com>\r\n'
+2025/11/15 02:27:17 [SMTP 127.0.0.1:37824] [PROTO: MAIL] Processing line: MAIL FROM:<abxiko5107@gmail.com>
+2025/11/15 02:27:17 [SMTP 127.0.0.1:37824] [PROTO: MAIL] In state 6, got command 'MAIL', args 'FROM:<abxiko5107@gmail.com>'
+2025/11/15 02:27:17 [SMTP 127.0.0.1:37824] [PROTO: MAIL] In MAIL state
+2025/11/15 02:27:17 [SMTP 127.0.0.1:37824] [PROTO: MAIL] Got MAIL command, switching to RCPT state
+2025/11/15 02:27:17 [SMTP 127.0.0.1:37824] Sent 36 bytes: '250 Sender abxiko5107@gmail.com ok\r\n'
+2025/11/15 02:27:17 [SMTP 127.0.0.1:37824] Received 25 bytes: 'RCPT TO:<fff@gmail.com>\r\n'
+2025/11/15 02:27:17 [SMTP 127.0.0.1:37824] [PROTO: RCPT] Processing line: RCPT TO:<fff@gmail.com>
+2025/11/15 02:27:17 [SMTP 127.0.0.1:37824] [PROTO: RCPT] In state 7, got command 'RCPT', args 'TO:<fff@gmail.com>'
+2025/11/15 02:27:17 [SMTP 127.0.0.1:37824] [PROTO: RCPT] In RCPT state
+2025/11/15 02:27:17 [SMTP 127.0.0.1:37824] [PROTO: RCPT] Got RCPT command
+2025/11/15 02:27:17 [SMTP 127.0.0.1:37824] Sent 32 bytes: '250 Recipient fff@gmail.com ok\r\n'
+2025/11/15 02:27:17 [SMTP 127.0.0.1:37824] Received 6 bytes: 'DATA\r\n'
+2025/11/15 02:27:17 [SMTP 127.0.0.1:37824] [PROTO: RCPT] Processing line: DATA
+2025/11/15 02:27:17 [SMTP 127.0.0.1:37824] [PROTO: RCPT] In state 7, got command 'DATA', args ''
+2025/11/15 02:27:17 [SMTP 127.0.0.1:37824] [PROTO: RCPT] In RCPT state
+2025/11/15 02:27:17 [SMTP 127.0.0.1:37824] [PROTO: RCPT] Got DATA command, switching to DATA state
+2025/11/15 02:27:17 [SMTP 127.0.0.1:37824] Sent 37 bytes: '354 End data with <CR><LF>.<CR><LF>\r\n'
+2025/11/15 02:27:17 [SMTP 127.0.0.1:37824] Received 272 bytes: 'From: abxiko5107@gmail.com\r\nTo: fff@gmail.com\r\nSubject: Email Verification\r\nMessage-ID: <ed5fdddc-760c-5908-908e-1563355de212@gmail.com>\r\nContent-Transfer-Encoding: 7bit\r\nDate: Sat, 15 Nov 2025 02:27:16 +0000\r\nMIME-Version: 1.0\r\nContent-Type: text/plain; charset=utf-8\r\n\r\n'
+2025/11/15 02:27:17 [SMTP 127.0.0.1:37824] Received 37 bytes: 'Your verification code is :56057\r\n.\r\n'
+2025/11/15 02:27:17 [SMTP 127.0.0.1:37824] [PROTO: DATA] Got EOF, storing message and switching to MAIL state
+2025/11/15 02:27:17 Parsing Content from string: 'From: abxiko5107@gmail.com
+To: fff@gmail.com
+Subject: Email Verification
+Message-ID: <ed5fdddc-760c-5908-908e-1563355de212@gmail.com>
+Content-Transfer-Encoding: 7bit
+Date: Sat, 15 Nov 2025 02:27:16 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Your verification code is :56057'
+2025/11/15 02:27:17 [SMTP 127.0.0.1:37824] Storing message to4HbP54ai3m6cUrF3OlQJgeJ-pL2kcOJVWA9xuPSeM=@mailhog.example
+2025/11/15 02:27:17 [SMTP 127.0.0.1:37824] Sent 80 bytes: '250 Ok: queued as to4HbP54ai3m6cUrF3OlQJgeJ-pL2kcOJVWA9xuPSeM=@mailhog.example\r\n'
+Got message in APIv2 websocket channel
+[APIv2] BROADCAST /api/v2/websocket
+Got message in APIv1 event stream
+Sending content: {
+  "ID": "to4HbP54ai3m6cUrF3OlQJgeJ-pL2kcOJVWA9xuPSeM=@mailhog.example",
+  "From": {
+    "Relays": null,
+    "Mailbox": "abxiko5107",
+    "Domain": "gmail.com",
+    "Params": ""
+  },
+  "To": [
+    {
+      "Relays": null,
+      "Mailbox": "fff",
+      "Domain": "gmail.com",
+      "Params": ""
+    }
+  ],
+  "Content": {
+    "Headers": {
+      "Content-Transfer-Encoding": [
+        "7bit"
+      ],
+      "Content-Type": [
+        "text/plain; charset=utf-8"
+      ],
+      "Date": [
+        "Sat, 15 Nov 2025 02:27:16 +0000"
+      ],
+      "From": [
+        "abxiko5107@gmail.com"
+      ],
+      "MIME-Version": [
+        "1.0"
+      ],
+      "Message-ID": [
+        "\u003ced5fdddc-760c-5908-908e-1563355de212@gmail.com\u003e"
+      ],
+      "Received": [
+        "from [127.0.0.1] by mailhog.example (MailHog)\r\n          id to4HbP54ai3m6cUrF3OlQJgeJ-pL2kcOJVWA9xuPSeM=@mailhog.example; Sat, 15 Nov 2025 02:27:17 +0000"
+      ],
+      "Return-Path": [
+        "\u003cabxiko5107@gmail.com\u003e"
+      ],
+      "Subject": [
+        "Email Verification"
+      ],
+      "To": [
+        "fff@gmail.com"
+      ]
+    },
+    "Body": "Your verification code is :56057",
+    "Size": 304,
+    "MIME": null
+  },
+  "Created": "2025-11-15T02:27:17.173087961Z",
+  "MIME": null,
+  "Raw": {
+    "From": "abxiko5107@gmail.com",
+    "To": [
+      "fff@gmail.com"
+    ],
+    "Data": "From: abxiko5107@gmail.com\r\nTo: fff@gmail.com\r\nSubject: Email Verification\r\nMessage-ID: \u003ced5fdddc-760c-5908-908e-1563355de212@gmail.com\u003e\r\nContent-Transfer-Encoding: 7bit\r\nDate: Sat, 15 Nov 2025 02:27:16 +0000\r\nMIME-Version: 1.0\r\nContent-Type: text/plain; charset=utf-8\r\n\r\nYour verification code is :56057",
+    "Helo": "[127.0.0.1]"
+  }
+}
+
+[APIv1] BROADCAST /api/v1/events
+2025/11/15 02:27:17 [SMTP 127.0.0.1:37824] Connection closed by remote host
+2025/11/15 02:27:17 [SMTP 127.0.0.1:37824] Session ended
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+2025/11/15 02:34:39 [SMTP 127.0.0.1:37940] Starting session
+2025/11/15 02:34:39 [SMTP 127.0.0.1:37940] [PROTO: INVALID] Started session, switching to ESTABLISH state
+2025/11/15 02:34:39 [SMTP 127.0.0.1:37940] Sent 35 bytes: '220 mailhog.example ESMTP MailHog\r\n'
+2025/11/15 02:34:39 [SMTP 127.0.0.1:37940] Received 18 bytes: 'EHLO [127.0.0.1]\r\n'
+2025/11/15 02:34:39 [SMTP 127.0.0.1:37940] [PROTO: ESTABLISH] Processing line: EHLO [127.0.0.1]
+2025/11/15 02:34:39 [SMTP 127.0.0.1:37940] [PROTO: ESTABLISH] In state 1, got command 'EHLO', args '[127.0.0.1]'
+2025/11/15 02:34:39 [SMTP 127.0.0.1:37940] [PROTO: ESTABLISH] In ESTABLISH state
+2025/11/15 02:34:39 [SMTP 127.0.0.1:37940] [PROTO: ESTABLISH] Got EHLO command, switching to MAIL state
+2025/11/15 02:34:39 [SMTP 127.0.0.1:37940] Sent 23 bytes: '250-Hello [127.0.0.1]\r\n'
+2025/11/15 02:34:39 [SMTP 127.0.0.1:37940] Sent 16 bytes: '250-PIPELINING\r\n'
+2025/11/15 02:34:39 [SMTP 127.0.0.1:37940] Sent 16 bytes: '250 AUTH PLAIN\r\n'
+2025/11/15 02:34:39 [SMTP 127.0.0.1:37940] Received 34 bytes: 'MAIL FROM:<abxiko5107@gmail.com>\r\n'
+2025/11/15 02:34:39 [SMTP 127.0.0.1:37940] [PROTO: MAIL] Processing line: MAIL FROM:<abxiko5107@gmail.com>
+2025/11/15 02:34:39 [SMTP 127.0.0.1:37940] [PROTO: MAIL] In state 6, got command 'MAIL', args 'FROM:<abxiko5107@gmail.com>'
+2025/11/15 02:34:39 [SMTP 127.0.0.1:37940] [PROTO: MAIL] In MAIL state
+2025/11/15 02:34:39 [SMTP 127.0.0.1:37940] [PROTO: MAIL] Got MAIL command, switching to RCPT state
+2025/11/15 02:34:39 [SMTP 127.0.0.1:37940] Sent 36 bytes: '250 Sender abxiko5107@gmail.com ok\r\n'
+2025/11/15 02:34:39 [SMTP 127.0.0.1:37940] Received 25 bytes: 'RCPT TO:<fff@gmail.com>\r\n'
+2025/11/15 02:34:39 [SMTP 127.0.0.1:37940] [PROTO: RCPT] Processing line: RCPT TO:<fff@gmail.com>
+2025/11/15 02:34:39 [SMTP 127.0.0.1:37940] [PROTO: RCPT] In state 7, got command 'RCPT', args 'TO:<fff@gmail.com>'
+2025/11/15 02:34:39 [SMTP 127.0.0.1:37940] [PROTO: RCPT] In RCPT state
+2025/11/15 02:34:39 [SMTP 127.0.0.1:37940] [PROTO: RCPT] Got RCPT command
+2025/11/15 02:34:39 [SMTP 127.0.0.1:37940] Sent 32 bytes: '250 Recipient fff@gmail.com ok\r\n'
+2025/11/15 02:34:39 [SMTP 127.0.0.1:37940] Received 6 bytes: 'DATA\r\n'
+2025/11/15 02:34:39 [SMTP 127.0.0.1:37940] [PROTO: RCPT] Processing line: DATA
+2025/11/15 02:34:39 [SMTP 127.0.0.1:37940] [PROTO: RCPT] In state 7, got command 'DATA', args ''
+2025/11/15 02:34:39 [SMTP 127.0.0.1:37940] [PROTO: RCPT] In RCPT state
+2025/11/15 02:34:39 [SMTP 127.0.0.1:37940] [PROTO: RCPT] Got DATA command, switching to DATA state
+2025/11/15 02:34:39 [SMTP 127.0.0.1:37940] Sent 37 bytes: '354 End data with <CR><LF>.<CR><LF>\r\n'
+2025/11/15 02:34:39 [SMTP 127.0.0.1:37942] Starting session
+2025/11/15 02:34:39 [SMTP 127.0.0.1:37942] [PROTO: INVALID] Started session, switching to ESTABLISH state
+2025/11/15 02:34:39 [SMTP 127.0.0.1:37942] Sent 35 bytes: '220 mailhog.example ESMTP MailHog\r\n'
+2025/11/15 02:34:39 [SMTP 127.0.0.1:37940] Received 272 bytes: 'From: abxiko5107@gmail.com\r\nTo: fff@gmail.com\r\nSubject: Email Verification\r\nMessage-ID: <020e2b73-9ad1-e402-958c-1c455ece1537@gmail.com>\r\nContent-Transfer-Encoding: 7bit\r\nDate: Sat, 15 Nov 2025 02:34:39 +0000\r\nMIME-Version: 1.0\r\nContent-Type: text/plain; charset=utf-8\r\n\r\n'
+2025/11/15 02:34:39 [SMTP 127.0.0.1:37942] Received 18 bytes: 'EHLO [127.0.0.1]\r\n'
+2025/11/15 02:34:39 [SMTP 127.0.0.1:37942] [PROTO: ESTABLISH] Processing line: EHLO [127.0.0.1]
+2025/11/15 02:34:39 [SMTP 127.0.0.1:37942] [PROTO: ESTABLISH] In state 1, got command 'EHLO', args '[127.0.0.1]'
+2025/11/15 02:34:39 [SMTP 127.0.0.1:37942] [PROTO: ESTABLISH] In ESTABLISH state
+2025/11/15 02:34:39 [SMTP 127.0.0.1:37942] [PROTO: ESTABLISH] Got EHLO command, switching to MAIL state
+2025/11/15 02:34:39 [SMTP 127.0.0.1:37942] Sent 23 bytes: '250-Hello [127.0.0.1]\r\n'
+2025/11/15 02:34:39 [SMTP 127.0.0.1:37942] Sent 16 bytes: '250-PIPELINING\r\n'
+2025/11/15 02:34:39 [SMTP 127.0.0.1:37942] Sent 16 bytes: '250 AUTH PLAIN\r\n'
+2025/11/15 02:34:39 [SMTP 127.0.0.1:37942] Received 6 bytes: 'QUIT\r\n'
+2025/11/15 02:34:39 [SMTP 127.0.0.1:37942] [PROTO: MAIL] Processing line: QUIT
+2025/11/15 02:34:39 [SMTP 127.0.0.1:37942] [PROTO: MAIL] In state 6, got command 'QUIT', args ''
+2025/11/15 02:34:39 [SMTP 127.0.0.1:37942] [PROTO: MAIL] Got QUIT verb, staying in MAIL state
+2025/11/15 02:34:39 [SMTP 127.0.0.1:37942] Sent 9 bytes: '221 Bye\r\n'
+2025/11/15 02:34:39 [SMTP 127.0.0.1:37942] Session ended
+2025/11/15 02:34:39 [SMTP 127.0.0.1:37940] Received 37 bytes: 'Your verification code is :16220\r\n.\r\n'
+2025/11/15 02:34:39 [SMTP 127.0.0.1:37940] [PROTO: DATA] Got EOF, storing message and switching to MAIL state
+2025/11/15 02:34:39 Parsing Content from string: 'From: abxiko5107@gmail.com
+To: fff@gmail.com
+Subject: Email Verification
+Message-ID: <020e2b73-9ad1-e402-958c-1c455ece1537@gmail.com>
+Content-Transfer-Encoding: 7bit
+Date: Sat, 15 Nov 2025 02:34:39 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Your verification code is :16220'
+2025/11/15 02:34:39 [SMTP 127.0.0.1:37940] Storing message 7Bsi0CqcqFwtpKUN37XHpJ_nODoIWfmkrEz09ssY9mY=@mailhog.example
+2025/11/15 02:34:39 [SMTP 127.0.0.1:37940] Sent 80 bytes: '250 Ok: queued as 7Bsi0CqcqFwtpKUN37XHpJ_nODoIWfmkrEz09ssY9mY=@mailhog.example\r\n'
+Got message in APIv1 event stream
+Sending content: {
+  "ID": "7Bsi0CqcqFwtpKUN37XHpJ_nODoIWfmkrEz09ssY9mY=@mailhog.example",
+  "From": {
+    "Relays": null,
+    "Mailbox": "abxiko5107",
+    "Domain": "gmail.com",
+    "Params": ""
+  },
+  "To": [
+    {
+      "Relays": null,
+      "Mailbox": "fff",
+      "Domain": "gmail.com",
+      "Params": ""
+    }
+  ],
+  "Content": {
+    "Headers": {
+      "Content-Transfer-Encoding": [
+        "7bit"
+      ],
+      "Content-Type": [
+        "text/plain; charset=utf-8"
+      ],
+      "Date": [
+        "Sat, 15 Nov 2025 02:34:39 +0000"
+      ],
+      "From": [
+        "abxiko5107@gmail.com"
+      ],
+      "MIME-Version": [
+        "1.0"
+      ],
+      "Message-ID": [
+        "\u003c020e2b73-9ad1-e402-958c-1c455ece1537@gmail.com\u003e"
+      ],
+      "Received": [
+        "from [127.0.0.1] by mailhog.example (MailHog)\r\n          id 7Bsi0CqcqFwtpKUN37XHpJ_nODoIWfmkrEz09ssY9mY=@mailhog.example; Sat, 15 Nov 2025 02:34:39 +0000"
+      ],
+      "Return-Path": [
+        "\u003cabxiko5107@gmail.com\u003e"
+      ],
+      "Subject": [
+        "Email Verification"
+      ],
+      "To": [
+        "fff@gmail.com"
+      ]
+    },
+    "Body": "Your verification code is :16220",
+    "Size": 304,
+    "MIME": null
+  },
+  "Created": "2025-11-15T02:34:39.876105219Z",
+  "MIME": null,
+  "Raw": {
+    "From": "abxiko5107@gmail.com",
+    "To": [
+      "fff@gmail.com"
+    ],
+    "Data": "From: abxiko5107@gmail.com\r\nTo: fff@gmail.com\r\nSubject: Email Verification\r\nMessage-ID: \u003c020e2b73-9ad1-e402-958c-1c455ece1537@gmail.com\u003e\r\nContent-Transfer-Encoding: 7bit\r\nDate: Sat, 15 Nov 2025 02:34:39 +0000\r\nMIME-Version: 1.0\r\nContent-Type: text/plain; charset=utf-8\r\n\r\nYour verification code is :16220",
+    "Helo": "[127.0.0.1]"
+  }
+}
+
+[APIv1] BROADCAST /api/v1/events
+Got message in APIv2 websocket channel
+[APIv2] BROADCAST /api/v2/websocket
+2025/11/15 02:34:39 [SMTP 127.0.0.1:37940] Connection closed by remote host
+2025/11/15 02:34:39 [SMTP 127.0.0.1:37940] Session ended
+[APIv2] GET /api/v2/websocket
+[APIv2] GET /api/v2/messages
+[APIv1] KEEPALIVE /api/v1/events
+[APIv2] GET /api/v2/jim
+[APIv2] GET /api/v2/messages
+[APIv2] GET /api/v2/websocket
+[APIv1] GET /api/v1/messages/7Bsi0CqcqFwtpKUN37XHpJ_nODoIWfmkrEz09ssY9mY=@mailhog.example
+
+[APIv1] POST /api/v1/messages
+[APIv2] GET /api/v2/messages
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] POST /api/v1/messages
+[APIv2] GET /api/v2/messages
+[APIv2] GET /api/v2/jim
+[APIv2] GET /api/v2/messages
+[APIv2] GET /api/v2/websocket
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+2025/11/15 02:54:13 [SMTP 127.0.0.1:38288] Starting session
+2025/11/15 02:54:13 [SMTP 127.0.0.1:38288] [PROTO: INVALID] Started session, switching to ESTABLISH state
+2025/11/15 02:54:13 [SMTP 127.0.0.1:38288] Sent 35 bytes: '220 mailhog.example ESMTP MailHog\r\n'
+2025/11/15 02:54:13 [SMTP 127.0.0.1:38288] Received 18 bytes: 'EHLO [127.0.0.1]\r\n'
+2025/11/15 02:54:13 [SMTP 127.0.0.1:38288] [PROTO: ESTABLISH] Processing line: EHLO [127.0.0.1]
+2025/11/15 02:54:13 [SMTP 127.0.0.1:38288] [PROTO: ESTABLISH] In state 1, got command 'EHLO', args '[127.0.0.1]'
+2025/11/15 02:54:13 [SMTP 127.0.0.1:38288] [PROTO: ESTABLISH] In ESTABLISH state
+2025/11/15 02:54:13 [SMTP 127.0.0.1:38288] [PROTO: ESTABLISH] Got EHLO command, switching to MAIL state
+2025/11/15 02:54:13 [SMTP 127.0.0.1:38288] Sent 23 bytes: '250-Hello [127.0.0.1]\r\n'
+2025/11/15 02:54:13 [SMTP 127.0.0.1:38288] Sent 16 bytes: '250-PIPELINING\r\n'
+2025/11/15 02:54:13 [SMTP 127.0.0.1:38288] Sent 16 bytes: '250 AUTH PLAIN\r\n'
+2025/11/15 02:54:14 [SMTP 127.0.0.1:38288] Received 34 bytes: 'MAIL FROM:<abxiko5107@gmail.com>\r\n'
+2025/11/15 02:54:14 [SMTP 127.0.0.1:38288] [PROTO: MAIL] Processing line: MAIL FROM:<abxiko5107@gmail.com>
+2025/11/15 02:54:14 [SMTP 127.0.0.1:38288] [PROTO: MAIL] In state 6, got command 'MAIL', args 'FROM:<abxiko5107@gmail.com>'
+2025/11/15 02:54:14 [SMTP 127.0.0.1:38288] [PROTO: MAIL] In MAIL state
+2025/11/15 02:54:14 [SMTP 127.0.0.1:38288] [PROTO: MAIL] Got MAIL command, switching to RCPT state
+2025/11/15 02:54:14 [SMTP 127.0.0.1:38288] Sent 36 bytes: '250 Sender abxiko5107@gmail.com ok\r\n'
+2025/11/15 02:54:14 [SMTP 127.0.0.1:38288] Received 27 bytes: 'RCPT TO:<hasan@gmail.com>\r\n'
+2025/11/15 02:54:14 [SMTP 127.0.0.1:38288] [PROTO: RCPT] Processing line: RCPT TO:<hasan@gmail.com>
+2025/11/15 02:54:14 [SMTP 127.0.0.1:38288] [PROTO: RCPT] In state 7, got command 'RCPT', args 'TO:<hasan@gmail.com>'
+2025/11/15 02:54:14 [SMTP 127.0.0.1:38288] [PROTO: RCPT] In RCPT state
+2025/11/15 02:54:14 [SMTP 127.0.0.1:38288] [PROTO: RCPT] Got RCPT command
+2025/11/15 02:54:14 [SMTP 127.0.0.1:38288] Sent 34 bytes: '250 Recipient hasan@gmail.com ok\r\n'
+2025/11/15 02:54:14 [SMTP 127.0.0.1:38288] Received 6 bytes: 'DATA\r\n'
+2025/11/15 02:54:14 [SMTP 127.0.0.1:38288] [PROTO: RCPT] Processing line: DATA
+2025/11/15 02:54:14 [SMTP 127.0.0.1:38288] [PROTO: RCPT] In state 7, got command 'DATA', args ''
+2025/11/15 02:54:14 [SMTP 127.0.0.1:38288] [PROTO: RCPT] In RCPT state
+2025/11/15 02:54:14 [SMTP 127.0.0.1:38288] [PROTO: RCPT] Got DATA command, switching to DATA state
+2025/11/15 02:54:14 [SMTP 127.0.0.1:38288] Sent 37 bytes: '354 End data with <CR><LF>.<CR><LF>\r\n'
+2025/11/15 02:54:14 [SMTP 127.0.0.1:38288] Received 274 bytes: 'From: abxiko5107@gmail.com\r\nTo: hasan@gmail.com\r\nSubject: Email Verification\r\nMessage-ID: <15e872a8-657d-c6a0-f3c7-12b97e0acb40@gmail.com>\r\nContent-Transfer-Encoding: 7bit\r\nDate: Sat, 15 Nov 2025 02:54:13 +0000\r\nMIME-Version: 1.0\r\nContent-Type: text/plain; charset=utf-8\r\n\r\n'
+2025/11/15 02:54:14 [SMTP 127.0.0.1:38288] Received 37 bytes: 'Your verification code is :59027\r\n.\r\n'
+2025/11/15 02:54:14 [SMTP 127.0.0.1:38288] [PROTO: DATA] Got EOF, storing message and switching to MAIL state
+2025/11/15 02:54:14 Parsing Content from string: 'From: abxiko5107@gmail.com
+To: hasan@gmail.com
+Subject: Email Verification
+Message-ID: <15e872a8-657d-c6a0-f3c7-12b97e0acb40@gmail.com>
+Content-Transfer-Encoding: 7bit
+Date: Sat, 15 Nov 2025 02:54:13 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Your verification code is :59027'
+2025/11/15 02:54:14 [SMTP 127.0.0.1:38288] Storing message oE8PgZOevF3GKBWn_OoOgvO0LhwZouxaEm3PIXQWlIo=@mailhog.example
+2025/11/15 02:54:14 [SMTP 127.0.0.1:38288] Sent 80 bytes: '250 Ok: queued as oE8PgZOevF3GKBWn_OoOgvO0LhwZouxaEm3PIXQWlIo=@mailhog.example\r\n'
+Got message in APIv2 websocket channel
+[APIv2] BROADCAST /api/v2/websocket
+Got message in APIv1 event stream
+Sending content: {
+  "ID": "oE8PgZOevF3GKBWn_OoOgvO0LhwZouxaEm3PIXQWlIo=@mailhog.example",
+  "From": {
+    "Relays": null,
+    "Mailbox": "abxiko5107",
+    "Domain": "gmail.com",
+    "Params": ""
+  },
+  "To": [
+    {
+      "Relays": null,
+      "Mailbox": "hasan",
+      "Domain": "gmail.com",
+      "Params": ""
+    }
+  ],
+  "Content": {
+    "Headers": {
+      "Content-Transfer-Encoding": [
+        "7bit"
+      ],
+      "Content-Type": [
+        "text/plain; charset=utf-8"
+      ],
+      "Date": [
+        "Sat, 15 Nov 2025 02:54:13 +0000"
+      ],
+      "From": [
+        "abxiko5107@gmail.com"
+      ],
+      "MIME-Version": [
+        "1.0"
+      ],
+      "Message-ID": [
+        "\u003c15e872a8-657d-c6a0-f3c7-12b97e0acb40@gmail.com\u003e"
+      ],
+      "Received": [
+        "from [127.0.0.1] by mailhog.example (MailHog)\r\n          id oE8PgZOevF3GKBWn_OoOgvO0LhwZouxaEm3PIXQWlIo=@mailhog.example; Sat, 15 Nov 2025 02:54:14 +0000"
+      ],
+      "Return-Path": [
+        "\u003cabxiko5107@gmail.com\u003e"
+      ],
+      "Subject": [
+        "Email Verification"
+      ],
+      "To": [
+        "hasan@gmail.com"
+      ]
+    },
+    "Body": "Your verification code is :59027",
+    "Size": 306,
+    "MIME": null
+  },
+  "Created": "2025-11-15T02:54:14.102284673Z",
+  "MIME": null,
+  "Raw": {
+    "From": "abxiko5107@gmail.com",
+    "To": [
+      "hasan@gmail.com"
+    ],
+    "Data": "From: abxiko5107@gmail.com\r\nTo: hasan@gmail.com\r\nSubject: Email Verification\r\nMessage-ID: \u003c15e872a8-657d-c6a0-f3c7-12b97e0acb40@gmail.com\u003e\r\nContent-Transfer-Encoding: 7bit\r\nDate: Sat, 15 Nov 2025 02:54:13 +0000\r\nMIME-Version: 1.0\r\nContent-Type: text/plain; charset=utf-8\r\n\r\nYour verification code is :59027",
+    "Helo": "[127.0.0.1]"
+  }
+}
+
+[APIv1] BROADCAST /api/v1/events
+2025/11/15 02:54:14 [SMTP 127.0.0.1:38288] Connection closed by remote host
+2025/11/15 02:54:14 [SMTP 127.0.0.1:38288] Session ended
+2025/11/15 02:54:19 [SMTP 127.0.0.1:38290] Starting session
+2025/11/15 02:54:19 [SMTP 127.0.0.1:38290] [PROTO: INVALID] Started session, switching to ESTABLISH state
+2025/11/15 02:54:19 [SMTP 127.0.0.1:38290] Sent 35 bytes: '220 mailhog.example ESMTP MailHog\r\n'
+2025/11/15 02:54:19 [SMTP 127.0.0.1:38290] Received 18 bytes: 'EHLO [127.0.0.1]\r\n'
+2025/11/15 02:54:19 [SMTP 127.0.0.1:38290] [PROTO: ESTABLISH] Processing line: EHLO [127.0.0.1]
+2025/11/15 02:54:19 [SMTP 127.0.0.1:38290] [PROTO: ESTABLISH] In state 1, got command 'EHLO', args '[127.0.0.1]'
+2025/11/15 02:54:19 [SMTP 127.0.0.1:38290] [PROTO: ESTABLISH] In ESTABLISH state
+2025/11/15 02:54:19 [SMTP 127.0.0.1:38290] [PROTO: ESTABLISH] Got EHLO command, switching to MAIL state
+2025/11/15 02:54:19 [SMTP 127.0.0.1:38290] Sent 23 bytes: '250-Hello [127.0.0.1]\r\n'
+2025/11/15 02:54:19 [SMTP 127.0.0.1:38290] Sent 16 bytes: '250-PIPELINING\r\n'
+2025/11/15 02:54:19 [SMTP 127.0.0.1:38290] Sent 16 bytes: '250 AUTH PLAIN\r\n'
+2025/11/15 02:54:19 [SMTP 127.0.0.1:38290] Received 6 bytes: 'QUIT\r\n'
+2025/11/15 02:54:19 [SMTP 127.0.0.1:38290] [PROTO: MAIL] Processing line: QUIT
+2025/11/15 02:54:19 [SMTP 127.0.0.1:38290] [PROTO: MAIL] In state 6, got command 'QUIT', args ''
+2025/11/15 02:54:19 [SMTP 127.0.0.1:38290] [PROTO: MAIL] Got QUIT verb, staying in MAIL state
+2025/11/15 02:54:19 [SMTP 127.0.0.1:38290] Sent 9 bytes: '221 Bye\r\n'
+2025/11/15 02:54:19 [SMTP 127.0.0.1:38290] Session ended
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+2025/11/15 04:20:30 [SMTP 127.0.0.1:38870] Starting session
+2025/11/15 04:20:30 [SMTP 127.0.0.1:38868] Starting session
+2025/11/15 04:20:30 [SMTP 127.0.0.1:38868] [PROTO: INVALID] Started session, switching to ESTABLISH state
+2025/11/15 04:20:30 [SMTP 127.0.0.1:38870] [PROTO: INVALID] Started session, switching to ESTABLISH state
+2025/11/15 04:20:30 [SMTP 127.0.0.1:38868] Sent 35 bytes: '220 mailhog.example ESMTP MailHog\r\n'
+2025/11/15 04:20:30 [SMTP 127.0.0.1:38870] Sent 35 bytes: '220 mailhog.example ESMTP MailHog\r\n'
+2025/11/15 04:20:30 [SMTP 127.0.0.1:38868] Received 18 bytes: 'EHLO [127.0.0.1]\r\n'
+2025/11/15 04:20:30 [SMTP 127.0.0.1:38868] [PROTO: ESTABLISH] Processing line: EHLO [127.0.0.1]
+2025/11/15 04:20:30 [SMTP 127.0.0.1:38868] [PROTO: ESTABLISH] In state 1, got command 'EHLO', args '[127.0.0.1]'
+2025/11/15 04:20:30 [SMTP 127.0.0.1:38868] [PROTO: ESTABLISH] In ESTABLISH state
+2025/11/15 04:20:30 [SMTP 127.0.0.1:38868] [PROTO: ESTABLISH] Got EHLO command, switching to MAIL state
+2025/11/15 04:20:30 [SMTP 127.0.0.1:38868] Sent 23 bytes: '250-Hello [127.0.0.1]\r\n'
+2025/11/15 04:20:30 [SMTP 127.0.0.1:38868] Sent 16 bytes: '250-PIPELINING\r\n'
+2025/11/15 04:20:30 [SMTP 127.0.0.1:38868] Sent 16 bytes: '250 AUTH PLAIN\r\n'
+2025/11/15 04:20:30 [SMTP 127.0.0.1:38870] Received 18 bytes: 'EHLO [127.0.0.1]\r\n'
+2025/11/15 04:20:30 [SMTP 127.0.0.1:38870] [PROTO: ESTABLISH] Processing line: EHLO [127.0.0.1]
+2025/11/15 04:20:30 [SMTP 127.0.0.1:38870] [PROTO: ESTABLISH] In state 1, got command 'EHLO', args '[127.0.0.1]'
+2025/11/15 04:20:30 [SMTP 127.0.0.1:38870] [PROTO: ESTABLISH] In ESTABLISH state
+2025/11/15 04:20:30 [SMTP 127.0.0.1:38870] [PROTO: ESTABLISH] Got EHLO command, switching to MAIL state
+2025/11/15 04:20:30 [SMTP 127.0.0.1:38870] Sent 23 bytes: '250-Hello [127.0.0.1]\r\n'
+2025/11/15 04:20:30 [SMTP 127.0.0.1:38870] Sent 16 bytes: '250-PIPELINING\r\n'
+2025/11/15 04:20:30 [SMTP 127.0.0.1:38870] Sent 16 bytes: '250 AUTH PLAIN\r\n'
+2025/11/15 04:20:30 [SMTP 127.0.0.1:38868] Received 6 bytes: 'QUIT\r\n'
+2025/11/15 04:20:30 [SMTP 127.0.0.1:38868] [PROTO: MAIL] Processing line: QUIT
+2025/11/15 04:20:30 [SMTP 127.0.0.1:38868] [PROTO: MAIL] In state 6, got command 'QUIT', args ''
+2025/11/15 04:20:30 [SMTP 127.0.0.1:38868] [PROTO: MAIL] Got QUIT verb, staying in MAIL state
+2025/11/15 04:20:30 [SMTP 127.0.0.1:38868] Sent 9 bytes: '221 Bye\r\n'
+2025/11/15 04:20:30 [SMTP 127.0.0.1:38868] Session ended
+2025/11/15 04:20:30 [SMTP 127.0.0.1:38870] Received 34 bytes: 'MAIL FROM:<abxiko5107@gmail.com>\r\n'
+2025/11/15 04:20:30 [SMTP 127.0.0.1:38870] [PROTO: MAIL] Processing line: MAIL FROM:<abxiko5107@gmail.com>
+2025/11/15 04:20:30 [SMTP 127.0.0.1:38870] [PROTO: MAIL] In state 6, got command 'MAIL', args 'FROM:<abxiko5107@gmail.com>'
+2025/11/15 04:20:30 [SMTP 127.0.0.1:38870] [PROTO: MAIL] In MAIL state
+2025/11/15 04:20:30 [SMTP 127.0.0.1:38870] [PROTO: MAIL] Got MAIL command, switching to RCPT state
+2025/11/15 04:20:30 [SMTP 127.0.0.1:38870] Sent 36 bytes: '250 Sender abxiko5107@gmail.com ok\r\n'
+2025/11/15 04:20:30 [SMTP 127.0.0.1:38870] Received 27 bytes: 'RCPT TO:<hasan@gmail.com>\r\n'
+2025/11/15 04:20:30 [SMTP 127.0.0.1:38870] [PROTO: RCPT] Processing line: RCPT TO:<hasan@gmail.com>
+2025/11/15 04:20:30 [SMTP 127.0.0.1:38870] [PROTO: RCPT] In state 7, got command 'RCPT', args 'TO:<hasan@gmail.com>'
+2025/11/15 04:20:30 [SMTP 127.0.0.1:38870] [PROTO: RCPT] In RCPT state
+2025/11/15 04:20:30 [SMTP 127.0.0.1:38870] [PROTO: RCPT] Got RCPT command
+2025/11/15 04:20:30 [SMTP 127.0.0.1:38870] Sent 34 bytes: '250 Recipient hasan@gmail.com ok\r\n'
+2025/11/15 04:20:30 [SMTP 127.0.0.1:38870] Received 6 bytes: 'DATA\r\n'
+2025/11/15 04:20:30 [SMTP 127.0.0.1:38870] [PROTO: RCPT] Processing line: DATA
+2025/11/15 04:20:30 [SMTP 127.0.0.1:38870] [PROTO: RCPT] In state 7, got command 'DATA', args ''
+2025/11/15 04:20:30 [SMTP 127.0.0.1:38870] [PROTO: RCPT] In RCPT state
+2025/11/15 04:20:30 [SMTP 127.0.0.1:38870] [PROTO: RCPT] Got DATA command, switching to DATA state
+2025/11/15 04:20:30 [SMTP 127.0.0.1:38870] Sent 37 bytes: '354 End data with <CR><LF>.<CR><LF>\r\n'
+2025/11/15 04:20:30 [SMTP 127.0.0.1:38870] Received 274 bytes: 'From: abxiko5107@gmail.com\r\nTo: hasan@gmail.com\r\nSubject: Email Verification\r\nMessage-ID: <cfd0cb68-7a67-b82e-d047-2ceac996f5a3@gmail.com>\r\nContent-Transfer-Encoding: 7bit\r\nDate: Sat, 15 Nov 2025 04:20:29 +0000\r\nMIME-Version: 1.0\r\nContent-Type: text/plain; charset=utf-8\r\n\r\n'
+2025/11/15 04:20:30 [SMTP 127.0.0.1:38870] Received 37 bytes: 'Your verification code is :75221\r\n.\r\n'
+2025/11/15 04:20:30 [SMTP 127.0.0.1:38870] [PROTO: DATA] Got EOF, storing message and switching to MAIL state
+2025/11/15 04:20:30 Parsing Content from string: 'From: abxiko5107@gmail.com
+To: hasan@gmail.com
+Subject: Email Verification
+Message-ID: <cfd0cb68-7a67-b82e-d047-2ceac996f5a3@gmail.com>
+Content-Transfer-Encoding: 7bit
+Date: Sat, 15 Nov 2025 04:20:29 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Your verification code is :75221'
+2025/11/15 04:20:30 [SMTP 127.0.0.1:38870] Storing message 1mo64lsy_6-R3uGWEpvoU58dih628jxUqQGJnexW_-M=@mailhog.example
+2025/11/15 04:20:30 [SMTP 127.0.0.1:38870] Sent 80 bytes: '250 Ok: queued as 1mo64lsy_6-R3uGWEpvoU58dih628jxUqQGJnexW_-M=@mailhog.example\r\n'
+Got message in APIv2 websocket channel
+[APIv2] BROADCAST /api/v2/websocket
+Got message in APIv1 event stream
+Sending content: {
+  "ID": "1mo64lsy_6-R3uGWEpvoU58dih628jxUqQGJnexW_-M=@mailhog.example",
+  "From": {
+    "Relays": null,
+    "Mailbox": "abxiko5107",
+    "Domain": "gmail.com",
+    "Params": ""
+  },
+  "To": [
+    {
+      "Relays": null,
+      "Mailbox": "hasan",
+      "Domain": "gmail.com",
+      "Params": ""
+    }
+  ],
+  "Content": {
+    "Headers": {
+      "Content-Transfer-Encoding": [
+        "7bit"
+      ],
+      "Content-Type": [
+        "text/plain; charset=utf-8"
+      ],
+      "Date": [
+        "Sat, 15 Nov 2025 04:20:29 +0000"
+      ],
+      "From": [
+        "abxiko5107@gmail.com"
+      ],
+      "MIME-Version": [
+        "1.0"
+      ],
+      "Message-ID": [
+        "\u003ccfd0cb68-7a67-b82e-d047-2ceac996f5a3@gmail.com\u003e"
+      ],
+      "Received": [
+        "from [127.0.0.1] by mailhog.example (MailHog)\r\n          id 1mo64lsy_6-R3uGWEpvoU58dih628jxUqQGJnexW_-M=@mailhog.example; Sat, 15 Nov 2025 04:20:30 +0000"
+      ],
+      "Return-Path": [
+        "\u003cabxiko5107@gmail.com\u003e"
+      ],
+      "Subject": [
+        "Email Verification"
+      ],
+      "To": [
+        "hasan@gmail.com"
+      ]
+    },
+    "Body": "Your verification code is :75221",
+    "Size": 306,
+    "MIME": null
+  },
+  "Created": "2025-11-15T04:20:30.286524883Z",
+  "MIME": null,
+  "Raw": {
+    "From": "abxiko5107@gmail.com",
+    "To": [
+      "hasan@gmail.com"
+    ],
+    "Data": "From: abxiko5107@gmail.com\r\nTo: hasan@gmail.com\r\nSubject: Email Verification\r\nMessage-ID: \u003ccfd0cb68-7a67-b82e-d047-2ceac996f5a3@gmail.com\u003e\r\nContent-Transfer-Encoding: 7bit\r\nDate: Sat, 15 Nov 2025 04:20:29 +0000\r\nMIME-Version: 1.0\r\nContent-Type: text/plain; charset=utf-8\r\n\r\nYour verification code is :75221",
+    "Helo": "[127.0.0.1]"
+  }
+}
+
+[APIv1] BROADCAST /api/v1/events
+2025/11/15 04:20:30 [SMTP 127.0.0.1:38870] Connection closed by remote host
+2025/11/15 04:20:30 [SMTP 127.0.0.1:38870] Session ended
+[APIv2] GET /api/v2/websocket
+[APIv2] GET /api/v2/jim
+[APIv2] GET /api/v2/messages
+[APIv2] GET /api/v2/websocket
+[APIv1] GET /api/v1/messages/oE8PgZOevF3GKBWn_OoOgvO0LhwZouxaEm3PIXQWlIo=@mailhog.example
+
+[APIv1] KEEPALIVE /api/v1/events
+[APIv2] GET /api/v2/websocket
+[APIv1] GET /api/v1/messages/1mo64lsy_6-R3uGWEpvoU58dih628jxUqQGJnexW_-M=@mailhog.example
+
+[APIv2] GET /api/v2/jim
+[APIv2] GET /api/v2/messages
+[APIv2] GET /api/v2/websocket
+[APIv1] GET /api/v1/messages/oE8PgZOevF3GKBWn_OoOgvO0LhwZouxaEm3PIXQWlIo=@mailhog.example
+
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv2] GET /api/v2/websocket
+[APIv1] GET /api/v1/messages/1mo64lsy_6-R3uGWEpvoU58dih628jxUqQGJnexW_-M=@mailhog.example
+
+[APIv1] POST /api/v1/messages/1mo64lsy_6-R3uGWEpvoU58dih628jxUqQGJnexW_-M=@mailhog.example/delete
+
+[APIv2] GET /api/v2/messages
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv2] GET /api/v2/websocket
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+2025/11/15 13:27:26 [SMTP 127.0.0.1:43520] Starting session
+2025/11/15 13:27:26 [SMTP 127.0.0.1:43520] [PROTO: INVALID] Started session, switching to ESTABLISH state
+2025/11/15 13:27:26 [SMTP 127.0.0.1:43520] Sent 35 bytes: '220 mailhog.example ESMTP MailHog\r\n'
+2025/11/15 13:27:26 [SMTP 127.0.0.1:43522] Starting session
+2025/11/15 13:27:26 [SMTP 127.0.0.1:43522] [PROTO: INVALID] Started session, switching to ESTABLISH state
+2025/11/15 13:27:26 [SMTP 127.0.0.1:43522] Sent 35 bytes: '220 mailhog.example ESMTP MailHog\r\n'
+2025/11/15 13:27:26 [SMTP 127.0.0.1:43520] Received 18 bytes: 'EHLO [127.0.0.1]\r\n'
+2025/11/15 13:27:26 [SMTP 127.0.0.1:43520] [PROTO: ESTABLISH] Processing line: EHLO [127.0.0.1]
+2025/11/15 13:27:26 [SMTP 127.0.0.1:43520] [PROTO: ESTABLISH] In state 1, got command 'EHLO', args '[127.0.0.1]'
+2025/11/15 13:27:26 [SMTP 127.0.0.1:43520] [PROTO: ESTABLISH] In ESTABLISH state
+2025/11/15 13:27:26 [SMTP 127.0.0.1:43520] [PROTO: ESTABLISH] Got EHLO command, switching to MAIL state
+2025/11/15 13:27:26 [SMTP 127.0.0.1:43520] Sent 23 bytes: '250-Hello [127.0.0.1]\r\n'
+2025/11/15 13:27:26 [SMTP 127.0.0.1:43520] Sent 16 bytes: '250-PIPELINING\r\n'
+2025/11/15 13:27:26 [SMTP 127.0.0.1:43520] Sent 16 bytes: '250 AUTH PLAIN\r\n'
+2025/11/15 13:27:26 [SMTP 127.0.0.1:43522] Received 18 bytes: 'EHLO [127.0.0.1]\r\n'
+2025/11/15 13:27:26 [SMTP 127.0.0.1:43522] [PROTO: ESTABLISH] Processing line: EHLO [127.0.0.1]
+2025/11/15 13:27:26 [SMTP 127.0.0.1:43522] [PROTO: ESTABLISH] In state 1, got command 'EHLO', args '[127.0.0.1]'
+2025/11/15 13:27:26 [SMTP 127.0.0.1:43522] [PROTO: ESTABLISH] In ESTABLISH state
+2025/11/15 13:27:26 [SMTP 127.0.0.1:43522] [PROTO: ESTABLISH] Got EHLO command, switching to MAIL state
+2025/11/15 13:27:26 [SMTP 127.0.0.1:43522] Sent 23 bytes: '250-Hello [127.0.0.1]\r\n'
+2025/11/15 13:27:26 [SMTP 127.0.0.1:43522] Sent 16 bytes: '250-PIPELINING\r\n'
+2025/11/15 13:27:26 [SMTP 127.0.0.1:43522] Sent 16 bytes: '250 AUTH PLAIN\r\n'
+2025/11/15 13:27:26 [SMTP 127.0.0.1:43520] Received 34 bytes: 'MAIL FROM:<abxiko5107@gmail.com>\r\n'
+2025/11/15 13:27:26 [SMTP 127.0.0.1:43520] [PROTO: MAIL] Processing line: MAIL FROM:<abxiko5107@gmail.com>
+2025/11/15 13:27:26 [SMTP 127.0.0.1:43520] [PROTO: MAIL] In state 6, got command 'MAIL', args 'FROM:<abxiko5107@gmail.com>'
+2025/11/15 13:27:26 [SMTP 127.0.0.1:43520] [PROTO: MAIL] In MAIL state
+2025/11/15 13:27:26 [SMTP 127.0.0.1:43520] [PROTO: MAIL] Got MAIL command, switching to RCPT state
+2025/11/15 13:27:26 [SMTP 127.0.0.1:43520] Sent 36 bytes: '250 Sender abxiko5107@gmail.com ok\r\n'
+2025/11/15 13:27:26 [SMTP 127.0.0.1:43522] Received 6 bytes: 'QUIT\r\n'
+2025/11/15 13:27:26 [SMTP 127.0.0.1:43522] [PROTO: MAIL] Processing line: QUIT
+2025/11/15 13:27:26 [SMTP 127.0.0.1:43522] [PROTO: MAIL] In state 6, got command 'QUIT', args ''
+2025/11/15 13:27:26 [SMTP 127.0.0.1:43522] [PROTO: MAIL] Got QUIT verb, staying in MAIL state
+2025/11/15 13:27:26 [SMTP 127.0.0.1:43522] Sent 9 bytes: '221 Bye\r\n'
+2025/11/15 13:27:26 [SMTP 127.0.0.1:43522] Session ended
+2025/11/15 13:27:26 [SMTP 127.0.0.1:43520] Received 27 bytes: 'RCPT TO:<hasan@gmail.com>\r\n'
+2025/11/15 13:27:26 [SMTP 127.0.0.1:43520] [PROTO: RCPT] Processing line: RCPT TO:<hasan@gmail.com>
+2025/11/15 13:27:26 [SMTP 127.0.0.1:43520] [PROTO: RCPT] In state 7, got command 'RCPT', args 'TO:<hasan@gmail.com>'
+2025/11/15 13:27:26 [SMTP 127.0.0.1:43520] [PROTO: RCPT] In RCPT state
+2025/11/15 13:27:26 [SMTP 127.0.0.1:43520] [PROTO: RCPT] Got RCPT command
+2025/11/15 13:27:26 [SMTP 127.0.0.1:43520] Sent 34 bytes: '250 Recipient hasan@gmail.com ok\r\n'
+2025/11/15 13:27:26 [SMTP 127.0.0.1:43520] Received 6 bytes: 'DATA\r\n'
+2025/11/15 13:27:26 [SMTP 127.0.0.1:43520] [PROTO: RCPT] Processing line: DATA
+2025/11/15 13:27:26 [SMTP 127.0.0.1:43520] [PROTO: RCPT] In state 7, got command 'DATA', args ''
+2025/11/15 13:27:26 [SMTP 127.0.0.1:43520] [PROTO: RCPT] In RCPT state
+2025/11/15 13:27:26 [SMTP 127.0.0.1:43520] [PROTO: RCPT] Got DATA command, switching to DATA state
+2025/11/15 13:27:26 [SMTP 127.0.0.1:43520] Sent 37 bytes: '354 End data with <CR><LF>.<CR><LF>\r\n'
+2025/11/15 13:27:26 [SMTP 127.0.0.1:43520] Received 274 bytes: 'From: abxiko5107@gmail.com\r\nTo: hasan@gmail.com\r\nSubject: Email Verification\r\nMessage-ID: <7503b962-ffd7-fac2-0f0d-c09f77f00925@gmail.com>\r\nContent-Transfer-Encoding: 7bit\r\nDate: Sat, 15 Nov 2025 13:27:26 +0000\r\nMIME-Version: 1.0\r\nContent-Type: text/plain; charset=utf-8\r\n\r\n'
+2025/11/15 13:27:26 [SMTP 127.0.0.1:43520] Received 37 bytes: 'Your verification code is :04350\r\n.\r\n'
+2025/11/15 13:27:26 [SMTP 127.0.0.1:43520] [PROTO: DATA] Got EOF, storing message and switching to MAIL state
+2025/11/15 13:27:26 Parsing Content from string: 'From: abxiko5107@gmail.com
+To: hasan@gmail.com
+Subject: Email Verification
+Message-ID: <7503b962-ffd7-fac2-0f0d-c09f77f00925@gmail.com>
+Content-Transfer-Encoding: 7bit
+Date: Sat, 15 Nov 2025 13:27:26 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Your verification code is :04350'
+2025/11/15 13:27:26 [SMTP 127.0.0.1:43520] Storing message 33zflByO9HlKmhYEqquHGlGi0ujoiP0t0llIkHqEQWo=@mailhog.example
+2025/11/15 13:27:26 [SMTP 127.0.0.1:43520] Sent 80 bytes: '250 Ok: queued as 33zflByO9HlKmhYEqquHGlGi0ujoiP0t0llIkHqEQWo=@mailhog.example\r\n'
+Got message in APIv1 event stream
+Got message in APIv2 websocket channel
+[APIv2] BROADCAST /api/v2/websocket
+Sending content: {
+  "ID": "33zflByO9HlKmhYEqquHGlGi0ujoiP0t0llIkHqEQWo=@mailhog.example",
+  "From": {
+    "Relays": null,
+    "Mailbox": "abxiko5107",
+    "Domain": "gmail.com",
+    "Params": ""
+  },
+  "To": [
+    {
+      "Relays": null,
+      "Mailbox": "hasan",
+      "Domain": "gmail.com",
+      "Params": ""
+    }
+  ],
+  "Content": {
+    "Headers": {
+      "Content-Transfer-Encoding": [
+        "7bit"
+      ],
+      "Content-Type": [
+        "text/plain; charset=utf-8"
+      ],
+      "Date": [
+        "Sat, 15 Nov 2025 13:27:26 +0000"
+      ],
+      "From": [
+        "abxiko5107@gmail.com"
+      ],
+      "MIME-Version": [
+        "1.0"
+      ],
+      "Message-ID": [
+        "\u003c7503b962-ffd7-fac2-0f0d-c09f77f00925@gmail.com\u003e"
+      ],
+      "Received": [
+        "from [127.0.0.1] by mailhog.example (MailHog)\r\n          id 33zflByO9HlKmhYEqquHGlGi0ujoiP0t0llIkHqEQWo=@mailhog.example; Sat, 15 Nov 2025 13:27:26 +0000"
+      ],
+      "Return-Path": [
+        "\u003cabxiko5107@gmail.com\u003e"
+      ],
+      "Subject": [
+        "Email Verification"
+      ],
+      "To": [
+        "hasan@gmail.com"
+      ]
+    },
+    "Body": "Your verification code is :04350",
+    "Size": 306,
+    "MIME": null
+  },
+  "Created": "2025-11-15T13:27:26.499308435Z",
+  "MIME": null,
+  "Raw": {
+    "From": "abxiko5107@gmail.com",
+    "To": [
+      "hasan@gmail.com"
+    ],
+    "Data": "From: abxiko5107@gmail.com\r\nTo: hasan@gmail.com\r\nSubject: Email Verification\r\nMessage-ID: \u003c7503b962-ffd7-fac2-0f0d-c09f77f00925@gmail.com\u003e\r\nContent-Transfer-Encoding: 7bit\r\nDate: Sat, 15 Nov 2025 13:27:26 +0000\r\nMIME-Version: 1.0\r\nContent-Type: text/plain; charset=utf-8\r\n\r\nYour verification code is :04350",
+    "Helo": "[127.0.0.1]"
+  }
+}
+
+[APIv1] BROADCAST /api/v1/events
+2025/11/15 13:27:26 [SMTP 127.0.0.1:43520] Connection closed by remote host
+2025/11/15 13:27:26 [SMTP 127.0.0.1:43520] Session ended
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv2] GET /api/v2/jim
+[APIv2] GET /api/v2/messages
+[APIv2] GET /api/v2/websocket
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] GET /api/v1/messages/33zflByO9HlKmhYEqquHGlGi0ujoiP0t0llIkHqEQWo=@mailhog.example
+
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv2] GET /api/v2/websocket
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] POST /api/v1/messages
+[APIv1] POST /api/v1/messages
+[APIv2] POST /api/v2/jim
+[APIv2] POST /api/v2/jim
+[APIv1] POST /api/v1/messages
+[APIv2] GET /api/v2/messages
+[APIv2] GET /api/v2/jim
+[APIv2] GET /api/v2/messages
+[APIv2] GET /api/v2/messages
+[APIv2] GET /api/v2/jim
+[APIv2] GET /api/v2/messages
+[APIv2] GET /api/v2/websocket
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
+[APIv1] KEEPALIVE /api/v1/events
